@@ -28,3 +28,11 @@
   padding: 20px 0 !important;
 }
 ```
+
+#### Add border to Input Group and turn it upside down
+```css
+.InputGroup_InputGroup__1Nm_2 {
+  border: 5px solid red;
+  transform: rotate(180deg);
+}
+```

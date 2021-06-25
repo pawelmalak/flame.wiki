@@ -36,3 +36,14 @@
   transform: rotate(180deg);
 }
 ```
+
+### Problem with caching
+Sometimes you might get custom css working fine on `ip:port` but not working on `flame.domain.tld`. Most of the time it's beacuse `flame.css` file is being cached. You have two ways of fixing it:
+- Hard reload your page by pressing `Ctrl` + `F5` after making changes
+- If you are using Cloudflare you can disable caching for specific files:
+  - Open `Rules` tab and click `Create Page Rule` button
+  - Type your flame instance url to match e.g. `flame.domain.tld/flame.css`
+  - Set `Cache Level` to `Bypass`
+  - Save and Deploy
+
+![Cloudflare Example](https://i.ibb.co/JmZx0BT/cache.png)

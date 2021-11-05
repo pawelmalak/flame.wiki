@@ -5,3 +5,4 @@ Wiki content:
     - [Search bar](https://github.com/pawelmalak/flame/wiki/Search-bar)
   - Customization
     - [Custom CSS](https://github.com/pawelmalak/flame/wiki/Custom-CSS)
+    - [Custom theme with CSS](https://github.com/pawelmalak/flame/wiki/Custom-theme-with-CSS)

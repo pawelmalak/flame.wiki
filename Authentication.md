@@ -40,9 +40,9 @@ Authenticated user has access to:
 - all settings
 
 Guest user has access to:
-- x
-- categories set to public
-- bookmarks set to public
+- all apps set to public (homescreen - only pinned, apps - all public apps)
+- all categories set to public (homescreen - only pinned, bookmarks - all public categories)
+- all bookmarks set to public (homescreen/bookmarks - only if parent category is set to public)
 - Theme and App sections of settings
 
 > If category is set to `hidden`, all bookmarks associated with it will also be hidden. Setting `visible` on specific bookmark **will not be respected**.

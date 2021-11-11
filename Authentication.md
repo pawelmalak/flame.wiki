@@ -31,7 +31,7 @@ To login, go to `Settings > App`. Authentication section contains form with two 
 - **password**: your password
 - **session duration**: how long auth token should be valid for 
 
-### Visibility
+### Access
 Authenticated user has access to:
 - all apps
 - all categories

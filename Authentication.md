@@ -1,5 +1,3 @@
-# THIS FEATURE IS STILL IN DEVELOPMENT
-
 ### Set custom password
 To set your own password, simply pass `PASSWORD=your_password` environment variable to your `docker run` command or your `docker-compose` file.
 
